@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 scanner.py — SN Security Migrator
-Copyright (c) 2026 Vladimir Kapustin. License: AGPL-3.0
+Copyright (C) 2026 Vladimir Kapustin
+SPDX-License-Identifier: AGPL-3.0
 """
 import json, os, re
 from dataclasses import dataclass, asdict, field
